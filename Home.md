@@ -1,1 +1,1 @@
-Most of the code is in the _Capstone/_ and _Capstone/Views/_ folders.
+ 
